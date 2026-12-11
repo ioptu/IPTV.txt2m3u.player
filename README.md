@@ -2,7 +2,7 @@
 ## M3U直播源
 
 ```
-https://gh-proxy.org/github.com/ioptu/IPTV.txt2m3u.player/raw/refs/heads/main/migu.m3u
+https://gh-proxy.org/github.com/ioptu/migu-video/raw/refs/heads/main/migu.m3u
 ```
 ```
 https://www.apsattv.com/freelivesports.m3u
